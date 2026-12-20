@@ -1,0 +1,16 @@
+# environment
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# downloaded talk videos (large, and not mine to redistribute)
+media/
+
+# MediaPipe models: download them, see README.md
+models/*.task
+
+# generated output: per-talk CSV/JSON, contact sheets, reports, rehearsal runs
+out/
+practice/
+report*/

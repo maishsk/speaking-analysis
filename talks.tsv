@@ -1,0 +1,19 @@
+id	label	lang	speakers	eyes	eye_box	eye_scale	pose_box	pose_scale	speech_window	diction_window	body_window
+4tRXaRDQEAY	Devoxx Poland 2025	en	yes	crop	1360,125,1910,670	2.5	1360,125,1910,670	2	2.95-1914.65	3.0-1914.6	3.0-1914.6
+9nqZJ8vCR6A	NIC 2026	en	yes	-	32,115,365,425	4	32,115,365,425	3	3.7-3082.6	3.7-3082.6	-
+asGcS9mW4Pk	next app (live demo)	en	yes	crop	1260,230,1640,800	2	-	-	0-1235.0	0-1235.0	-
+AvTerXEHmgI	Summit TLV (live demo)	he	yes	crop	1320,150,1920,840	2	-	-	497.7-1293.1	497.7-1293.1	-
+azL-4t6xOpk	Voxxed 2023	en	yes	crop	835,128,1275,592	2	835,128,1275,592	2	0-2038	2.2-2041.3	0-2038
+gpVjnaZIyqo	re:Invent DEV403 (co-presented)	en	yes	-	-	-	-	-	29.6-1252.2	29.6-1252.2	-
+gZywsFZV80g	FinTech talk	en	yes	-	-	-	-	-	3.2-1568.5	3.2-1568.5	-
+imFDARJO5c4	WAD 2026 Hidden Cost	en	no	crop	0,640,420,1060	2.5	0,640,420,1060	2.5	2.55-2083.0	-	2.6-2083.1
+IsCv-PcNPXI	LLMday	en	yes	-	1310,120,1910,470	3	-	-	2.85-1442.0	2.85-1442.25	-
+JSimGSGSRvA	re:Invent 2025 CNS416	en	yes	crop	0,30,430,480	3	0,30,430,480	2.5	4.2-3527.6	4.2-3527.6	4.2-3527.6
+LRHw5s27fL4	WAD 2025 Iceberg	en	yes	crop	25,665,390,1030	3	25,665,390,1030	2.5	0-1662.6	0-1600	0-1600
+oZk48Godku8	Leaders In Tech 2025	he	yes	crop	1370,760,1910,1060	3	1370,760,1910,1060	3	9.0-1486.9	9.0-1486.9	9.0-1486.9
+qhBA3geHki8	Build Stuff 2024 (webcam)	en	no	full	-	-	-	-	15.05-1737.2	15.1-1737.2	-
+r7t8rBQcqTE	Budapest Data+AI 2026	en	yes	crop	1590,0,1915,180	4	-	-	0-2567.4	0-2567.4	-
+RPi1Nh9j3ZQ	DevopsDays (live demo)	he	yes	crop	1360,0,1920,770	1.5	-	-	13.6-503.8	13.6-503.8	-
+RScQxYatbhc	DevDays Europe 2025 (remote)	en	no	crop	0,270,260,450	3	-	-	46.0-1994.2	46.0-1994.2	-
+s7pDBY3RCAk	Hebrew meetup (host intro)	he	yes	-	-	-	-	-	91.2-1949.4	91.2-1949.4	-
+XkeJ0D6CvwU	Berlin Buzzwords 2023	en	no	crop	13,107,373,613	2	13,107,373,613	2	7.3-1898.6	7.3-1898.6	0-1885

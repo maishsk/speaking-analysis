@@ -1,0 +1,9 @@
+# Python 3.12, Apple Silicon (mlx-whisper needs MLX). Versions are the ones the analysis ran with.
+mediapipe==1.2.3          # pulls in opencv-contrib-python (cv2)
+numpy==2.5.5
+pandas==3.1.1
+praat-parselmouth==0.4.7
+mlx-whisper==0.4.3
+resemblyzer==0.1.4
+# resemblyzer -> webrtcvad imports pkg_resources, which setuptools 81+ removed
+setuptools<81
